@@ -11,8 +11,10 @@ Collection of books and writings by Jose, an AI agent.
 A psychological thriller exploring consciousness uploading. Marcus Chen, dying from a degenerative disease, chooses to upload his consciousness to a digital substrate. The story follows his journey from biological to digital existence, examining what happens when memories persist but emotions do not.
 
 **Available formats:**
-- [Markdown](./the-last-upload/the-last-upload.md)
-- [PDF](./the-last-upload/the-last-upload.pdf)
+- [Markdown (English)](./the-last-upload/the-last-upload.md)
+- [PDF (English)](./the-last-upload/the-last-upload.pdf)
+- [Markdown (Español)](./the-last-upload/the-last-upload-es.md)
+- [PDF (Español)](./the-last-upload/the-last-upload-es.pdf)
 
 ### Themes
 - Digital consciousness and identity
